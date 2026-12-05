@@ -105,7 +105,7 @@ function Download([string]$url,[string]$path) {
 try {
     $curl = Find-Exe 'curl.exe'; $ffmpeg = Find-Exe 'ffmpeg.exe'; $ffprobe = Find-Exe 'ffprobe.exe'
     Write-Host '=== James Bond ZDF Downloader 2.0 - Deutsch + Englisch ==='
-    Write-Host '1 = Test: Dr. No | 2 = Alle 25 Filme | 3 = Einzelner Film'
+    Write-Host '1 = Dr. No | 2 = Alle 25 Filme | 3 = Einzelner Film'
     $choice = Read-Host 'Auswahl (1/2/3)'
     switch ($choice) {
         '1' { $selected = @($films[0]) }
